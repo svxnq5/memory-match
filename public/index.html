@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A calm, pastel memory matching game.">
+  <title>Memory Bloom — Match & Relax</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><a class="brand" href="/">✿ Memory Bloom</a><span class="tag">a little brain break</span></header>
+    <section class="intro">
+      <p class="eyebrow">PLAY • FOCUS • UNWIND</p>
+      <h1>Find your matching pairs.</h1>
+      <p class="sub">A tiny pastel pause in your day. Turn the cards and find every pair.</p>
+    </section>
+    <section class="toolbar" aria-label="Game stats">
+      <div class="stat"><span>Moves</span><strong id="moves">0</strong></div>
+      <div class="stat"><span>Time</span><strong id="time">00:00</strong></div>
+      <label class="level">Level <select id="level"><option value="8">Easy</option><option value="12" selected>Classic</option><option value="16">Challenge</option></select></label>
+      <button id="restart" class="soft-btn">↻ Restart</button>
+    </section>
+    <section id="board" class="board" aria-label="Memory cards"></section>
+    <section class="bottom">
+      <div class="leader">
+        <div><p class="eyebrow">COMMUNITY</p><h2>Top scores</h2></div>
+        <button id="refresh" class="text-btn">Refresh ↗</button>
+        <ol id="scores"><li>Loading scores…</li></ol>
+      </div>
+      <p class="note">Made for curious minds <span>♡</span></p>
+    </section>
+  </main>
+  <dialog id="win">
+    <div class="win-card"><div class="flower">✿</div><p class="eyebrow">WELL DONE</p><h2>All pairs found!</h2>
+      <p id="result"></p><label>Your name <input id="player" maxlength="18" placeholder="Your name"></label>
+      <button id="save" class="primary">Save my score</button><button id="close" class="text-btn">Play again</button>
+    </div>
+  </dialog>
+  <script src="app.js"></script>
+</body></html>
